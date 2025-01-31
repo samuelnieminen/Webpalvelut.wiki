@@ -3,4 +3,4 @@ Yritys myy ja markkoinoi sähköisiä paikkatietopalveluita. Niitä tuotetaan er
 
 
 ## NGINX-palvelin
-Palvelin
+Palvelin luodaan **Hyper-V**-virtuaalikoneella, jonka käyttöjärjestelmänä on **Debian 12**.
