@@ -50,5 +50,13 @@ Web-palvelin asennetaan seuraavia komentoja käyttämällä:
 ```shell
 apt update
 apt install nginx -y
+systemctl enable nginx
 
 ```
+
+Viimeinen komento tekee web-palvelimesta automaattisesti käynnistyvän. `systemctl`-komennolla käynnistetään ja sammutetaan palveluita:
+
+*`systemctl status nginx` näyttää palvelimen tilan ja sen käyttämät resurssit
+*`systemctl status stop nginx` pysäyttää palvelimen
+*`systemctl start nginx` käynnistää palvelimen
+*`systemctl restart nginx` käynnistää palvelimen uudelleen. Käytetään päivitysten yhteydessä 
