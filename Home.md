@@ -69,5 +69,12 @@ apt install curl
 curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
 sh setup-repos.sh
 apt-get install --install-recommends webmin usermin
+systemctl enable webmin
+systemctl start webmin
+```
+
+
+Webmin-palveluun päästään fyysisen koneen selaimella osoitteella `http://192.168.222.70/10000`.
+
 
 
