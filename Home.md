@@ -37,7 +37,7 @@ Koneen asennuksen jälkeen lisättiin ensimmäinen käyttäjä sudoers-ryhmään
 
 ```shell
 su - 
-add user user sudo
+adduser user sudo
 
 ```
 
