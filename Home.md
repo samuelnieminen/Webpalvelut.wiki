@@ -42,3 +42,13 @@ adduser user sudo
 ```
 
 Lisäyksen voi tehdä Debian 12-versiossa useilla eri tavoilla ks. https://itslinuxguide.com/add-users-sudoers-file-debian/
+
+
+### NGINX-palvelun asennus
+
+Web-palvelin asennetaan seuraavia komentoja käyttämällä:
+```shell
+apt update
+apt install nginx -y
+
+```
