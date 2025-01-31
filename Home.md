@@ -31,8 +31,14 @@ ensimmäinen käyttäjä | user
 ensimmäisen käyttäjän salasana | Q2werty
 
 
+Koneen palveluihin lisättiin **SSH**-palvelin. Muutoin asennus tehtiin oletusasetuksin.
 
+Koneen asennuksen jälkeen lisättiin ensimmäinen käyttäjä sudoers-ryhmään:
 
+```shell
+su - 
+add user user sudo
 
+```
 
-
+Lisäyksen voi tehdä Debian 12-versiossa useilla eri tavoilla ks. https://itslinuxguide.com/add-users-sudoers-file-debian/
