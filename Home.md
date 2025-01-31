@@ -27,6 +27,7 @@ DNS-palvelin 2 | 10.66.0.3
 konenimi (host) | webdeb
 verkko (network) | spatial.intra
 pääkäyttäjän salasana | Q2werty
+ensimmäinen käyttäjä | user
 ensimmäisen käyttäjän salasana | Q2werty
 
 
