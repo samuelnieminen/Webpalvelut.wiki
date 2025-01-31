@@ -17,6 +17,21 @@ Hard Disk: D:\Hyper-V\webdeb\webdeb\Virtual Hard Disks\webdeb.vhdx (VHDX, dynami
 Operating System: Will be installed from M:\lnx\Debian\debian-12.9.0-amd64-netinst.iso
 ```
 
-Koneelle määritelllään kiinteä IP-osoite `192.168.222.70/24`.
+Koneelle määritelllään kiinteä IP-osoite `192.168.222.70/24`. Muut asetukset ilmenevät seuraavasta taulukosta:
+
+| Asetus | Arvo |
+|---|---|
+Reititin | 192.168.222.1
+DNS-palvelin 1 | 10.66.0.2
+DNS-palvelin 2 | 10.66.0.3
+konenimi (host) | webdeb
+verkko (network) | spatial.intra
+pääkäyttäjän salasana | Q2werty
+ensimmäisen käyttäjän salasana | Q2werty
+
+
+
+
+
 
 
