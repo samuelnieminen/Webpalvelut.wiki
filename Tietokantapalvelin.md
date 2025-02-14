@@ -1,3 +1,7 @@
 # PostgreSQL
 Web-palvelimen taustapalveluiden tuottamiseen tarvitaan tietokantapalvelin.
 **PostgreSQL** ja sen **PostGIS**- laajennus ovat useimpien paikkatietoja tarjoavien sovellusten taustalla. PostreSQL-palvelimen voi asentaa Webmin-hallintasovelluksen avulla. Ainoastaan pääkäyttäjän salasana pitää määritellä erikseen joko komentoriviltä tai Usermin-työkalulla.
+
+Palvelimen asennus käynnistetään avaamalla `UN-used Modules` ja valitsemalla sieltä PostgreSQL Server. Asennuksen jälkeen lisätään vielä mahdolliset puuttuvat `Perl`-moduulit, jos asennus ilmoittaa niiden puuttuvan. Ilmoituskentässä on painike, joka suorittaa niiden asennuksen.
+
+Tämän jälkeen annetaan pääkäyttäjälle `postgres` salasanaksi esim. `Q2werty` ja tallennetaan käyttäjätiedot. Ulkopuoliset yhteydey sallitaan `Allowed Hosts`-painikkeella lisäämällä 192.168.222.0/24 Sallittujen koneiden listaan. Kaikki käyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin. Tämä luo rivin `host all all 192.168.222.0/24 md5` tiedostoon `pg_hba.conf`
