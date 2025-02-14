@@ -10,3 +10,4 @@ Tämän jälkeen annetaan pääkäyttäjälle `postgres` salasanaksi esim. `Q2we
 ![image](https://github.com/user-attachments/assets/06c1b7be-3445-441a-9d04-a2f2bdc44d2a)
 
 
+Kun `.conf`-tiedostoja on muokattu, palvelin on käynnistettävä uudelleen Webminin stop ja start-painikkeiden avulla tai annettava komentoriviltä komento `systemctl restart postgresql`.
