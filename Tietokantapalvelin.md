@@ -1,0 +1,3 @@
+# PostgreSQL
+Web-palvelimen taustapalveluiden tuottamiseen tarvitaan tietokantapalvelin.
+**PostgreSQL** ja sen **PostGIS**- laajennus ovat useimpien paikkatietoja tarjoavien sovellusten taustalla. PostreSQL-palvelimen voi asentaa Webmin-hallintasovelluksen avulla. Ainoastaan pääkäyttäjän salasana pitää määritellä erikseen joko komentoriviltä tai Usermin-työkalulla.
