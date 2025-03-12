@@ -4,12 +4,14 @@ Web-palvelimen taustapalveluiden tuottamiseen tarvitaan tietokantapalvelin.
 
 Palvelimen asennus käynnistetään avaamalla `UN-used Modules` ja valitsemalla sieltä PostgreSQL Server. Asennuksen jälkeen lisätään vielä mahdolliset puuttuvat `Perl`-moduulit, jos asennus ilmoittaa niiden puuttuvan. Ilmoituskentässä on painike, joka suorittaa niiden asennuksen.
 
-Tämän jälkeen annetaan pääkäyttäjälle `postgres` salasanaksi esim. `Q2werty` ja tallennetaan käyttäjätiedot. Ulkopuoliset yhteydey sallitaan `Allowed Hosts`-painikkeella lisäämällä 192.168.222.0/24 Sallittujen koneiden listaan. Kaikki käyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin. Tämä luo rivin `host all all 192.168.222.0/24 md5` tiedostoon `pg_hba.conf`. PostgreSQL v.15 ei kuitenkaan kuuntele oletuksena muita verkkokortteja kuin `127.0.0.1`-korttia. Jos halutaan, että kone kuuntelee kaikkia verkkokortteja, lisätään rivi `listen_addresses = 
-'*'` tiedostoon `postgresql.conf`. Debian-asennuksessa tiedosto löytyy `etc/postgresql/15/main`-hakemistosta.
+Tämän jälkeen annetaan pääkäyttäjälle `postgres` salasanaksi esim. `Q2werty` ja tallennetaan käyttäjätiedot. Ulkopuoliset yhteydey sallitaan `Allowed Hosts`-painikkeella lisäämällä 192.168.222.0/24 Sallittujen koneiden listaan. 
+
+
 
 ![image](https://github.com/user-attachments/assets/06c1b7be-3445-441a-9d04-a2f2bdc44d2a)
 
 
-Kaikki käyttäjät pääsevät näistä osoitteist
+
+Kaikki käyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin. Tämä luo rivin host all all 192.168.222.0/24 md5 tiedostoon pg_hba.conf. PostgreSQL v.15 ei kuitenkaan kuuntele oletuksena muita verkkokortteja kuin 127.0.0.1-korttia. Jos halutaan, että kone kuuntelee kaikkia verkkokortteja, lisätään rivi listen_addresses =  '*' tiedostoon postgresql.conf. Debian-asennuksessa tiedosto löytyy etc/postgresql/15/main-hakemistosta.
 
 Kun `.conf`-tiedostoja on muokattu, palvelin on käynnistettävä uudelleen Webminin stop ja start-painikkeiden avulla tai annettava komentoriviltä komento `systemctl restart postgresql`.
