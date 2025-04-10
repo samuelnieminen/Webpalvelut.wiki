@@ -42,3 +42,5 @@ Yhteys tietokantaan luodaan painikevalikosta "pistoke"-painikkeen avulla. Tietok
 
 
 ![kuva](https://github.com/user-attachments/assets/a42c04d4-4c69-467c-9113-4c336fc3ff63)
+
+Valitsemalla `Show all databases`-ruudun, yhteys näyttää palvelimen kaikki tietokannat. Yhteyden toiminta varmistetaan `Test Connection`-painikkeella.
