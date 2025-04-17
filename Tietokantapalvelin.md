@@ -105,3 +105,4 @@ Calle Keckelberg | Tietotekniset palvelut
 Harri Herkkäusko | Johto
 Assi Kalma | Taloushallinto Johto
 Tuittu Kiukkunen | Taloushallinto
+Liisa Lipevä | Osastosihteerit, Tietohallinto
