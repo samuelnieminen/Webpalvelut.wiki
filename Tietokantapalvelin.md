@@ -70,3 +70,5 @@ Sekä käyttäjälle, että ryhmälle voidaan määritellä käyttöoikeuksia er
 
 
 > :bulb: Termi `TRUNCATE` voi virheilmoituksissa myös tarkoittaa sitä, että syötetty tieto ei mahdu sille varattuun tilaan taulussa. Truncate -> katkaista
+
+Käyttöoikeudet kannattaa ensisijaisesti määritellä käyttäjäryhmille (rooleille, joilla ei ole Login-oikeutta) ja liittää sitten yksittäiset käyttäjät näihin ryhmiin.
