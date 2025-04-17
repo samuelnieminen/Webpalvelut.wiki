@@ -62,7 +62,7 @@ Sekä käyttäjälle, että ryhmälle voidaan määritellä käyttöoikeuksia er
 `UPDATE` | Muokata tietoa
 `DELETE` | Poistaa tietoa
 `TRUNCATE` | Poistaa kaikki tiedot
-`CREATE` | Luoda tietkantaobjekteja
+`CREATE` | Luoda tietokantaobjekteja
 `GRANT` | Myöntää oikeuksia
 `REFERENCES` | Määritellä relatioviittauksia
 `TRIGGER` | Käyttää liipaisimia
