@@ -95,3 +95,13 @@ Oikeuslyhenteet:
 * D (delete) poisto-oikeus
 
 Joissakin yhteyksissä käytetään myös lyhennettä CRUD, jossa C on Create, R Read, U Update (päivitys/muokkaus), D Delete (poisto)
+
+Luo seuraavat käyttäjät:
+
+| Käyttäjä | Ryhmät joihin kuuluu |
+|---|---|
+Jakke Jäynä | Tietotekniset palvelut
+Calle Keckelberg | Tietotekniset palvelut
+Harri Herkkäusko | Johto
+Assi Kalma | Taloushallinto Johto
+Tuittu Kiukkunen | Taloushallinto
