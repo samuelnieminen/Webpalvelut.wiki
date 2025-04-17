@@ -94,4 +94,4 @@ Oikeuslyhenteet:
 * M (Modify) muokkausoikeus
 * D (delete) poisto-oikeus
 
-Joissakin yhteyksissä käytetään myös lyhennettä CRUD, jossa C on Create, R Read, U Update (päivitys/muokkaus), D Delete (poista)
+Joissakin yhteyksissä käytetään myös lyhennettä CRUD, jossa C on Create, R Read, U Update (päivitys/muokkaus), D Delete (poisto)
