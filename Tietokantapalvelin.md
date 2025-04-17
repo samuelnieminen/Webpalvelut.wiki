@@ -101,8 +101,8 @@ Luo seuraavat käyttäjät:
 | Käyttäjä | Ryhmät joihin kuuluu |
 |---|---|
 Jakke Jäynä | Tietotekniset palvelut
-Calle Keckelberg | Tietotekniset palvelut
+Calle Keckelberg | Tietotekniset palvelut, Johto
 Harri Herkkäusko | Johto
-Assi Kalma | Taloushallinto Johto
+Assi Kalma | Taloushallinto, Johto
 Tuittu Kiukkunen | Taloushallinto
 Liisa Lipevä | Osastosihteerit, Tietohallinto
